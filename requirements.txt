@@ -1,0 +1,7 @@
+# Install the GPU-compatible Jittor build following its official installation guide.
+jittor
+numpy
+opencv-python
+pyyaml
+tqdm
+matplotlib
